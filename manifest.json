@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "数字资产管家",
+  "version": "1.0.0",
+  "description": "管理你的数字资产（网站订阅、APP购买、学习资源等）",
+  "permissions": [
+    "storage",
+    "bookmarks",
+    "notifications",
+    "alarms",
+    "contextMenus",
+    "activeTab",
+    "tabs",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_title": "数字资产管家"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
